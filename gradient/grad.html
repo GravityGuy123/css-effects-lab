@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid 6</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .container {
+            background: gainsboro;
+            /* background: linear-gradient(to right, rgb(187, 215, 228), rgb(235, 107, 196)); */
+            background: linear-gradient(to right, rgb(187, 215, 228) 0%, rgb(235, 107, 196) 100%);
+            display: grid;
+            gap: 10px;
+            height: 500px;
+            /* grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); */
+            grid-template-columns: repeat(3, minmax(100px, 1fr));
+            grid-auto-rows: minmax(100px, 1fr);
+            /* justify-items: center;
+            align-items: center; */
+            /* justify-content: center; */
+        }
+
+        .item-1 {
+        }
+        
+        .item-2 {
+        }
+
+        .item-3 {
+        }
+
+        .item-4 {
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items item-1">Item-1</div>
+        <div class="items item-2">Item-2</div>
+        <div class="items item-3">Item-3</div>
+        <div class="items item-4">Item-4</div>
+        <!-- <div class="items item-5">Item-5</div> -->
+        <!-- <div class="items item-6">Item-6</div>
+        <div class="items item-7">Item-7</div>
+        <div class="items item-8">Item-8</div>
+        <div class="items item-9">Item-9</div> -->
+    </div>
+</body>
+</html>

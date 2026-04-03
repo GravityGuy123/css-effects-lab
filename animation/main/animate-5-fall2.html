@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Powerful Falling Animation</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at top, rgba(90, 90, 160, 0.18), transparent 35%),
+                linear-gradient(to bottom, #050816, #0a1026, #02040b);
+        }
+
+        .container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .box {
+            position: absolute;
+            top: -160px;
+            border-radius: 999px;
+            opacity: 0.9;
+            filter: blur(0.3px);
+            animation-name: fall;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+        .box::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15), currentColor);
+            box-shadow:
+                0 0 10px currentColor,
+                0 0 20px currentColor,
+                0 0 35px currentColor;
+        }
+
+        .box::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            width: 14px;
+            height: 14px;
+            transform: translateX(-50%);
+            border-radius: 50%;
+            background-color: currentColor;
+            filter: blur(6px);
+            opacity: 0.7;
+        }
+
+        .box-1 {
+            left: 8%;
+            width: 6px;
+            height: 130px;
+            color: #8b5cf6;
+            animation-duration: 1.8s;
+            animation-delay: 0s;
+        }
+
+        .box-2 {
+            left: 24%;
+            width: 5px;
+            height: 170px;
+            color: #ff00b7;
+            animation-duration: 2.4s;
+            animation-delay: 0.4s;
+        }
+
+        .box-3 {
+            left: 41%;
+            width: 7px;
+            height: 145px;
+            color: #2563eb;
+            animation-duration: 1.6s;
+            animation-delay: 0.8s;
+        }
+
+        .box-4 {
+            left: 62%;
+            width: 4px;
+            height: 190px;
+            color: #06b6d4;
+            animation-duration: 2s;
+            animation-delay: 0.2s;
+        }
+
+        .box-5 {
+            left: 80%;
+            width: 6px;
+            height: 155px;
+            color: #22c55e;
+            animation-duration: 2.2s;
+            animation-delay: 1s;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-180px) translateX(0) scaleY(0.9);
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 1;
+            }
+
+            35% {
+                transform: translateY(35vh) translateX(15px) scaleY(1);
+            }
+
+            65% {
+                transform: translateY(70vh) translateX(-10px) scaleY(1.05);
+            }
+
+            100% {
+                transform: translateY(120vh) translateX(10px) scaleY(0.95);
+                opacity: 0.2;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="box box-1"></section>
+        <section class="box box-2"></section>
+        <section class="box box-3"></section>
+        <section class="box box-4"></section>
+        <section class="box box-5"></section>
+    </div>
+</body>
+</html>

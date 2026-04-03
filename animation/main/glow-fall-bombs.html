@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glowing Falling Animation</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at top, rgba(80, 120, 255, 0.15), transparent 30%),
+                linear-gradient(to bottom, #030711, #08111f 45%, #02050b 100%);
+        }
+
+        .container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .drop {
+            position: absolute;
+            top: -180px;
+            border-radius: 999px;
+            opacity: 0;
+            animation-name: fall;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+        .drop::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0.95),
+                currentColor 35%,
+                rgba(255, 255, 255, 0.15)
+            );
+            box-shadow:
+                0 0 10px currentColor,
+                0 0 20px currentColor,
+                0 0 40px currentColor,
+                0 0 70px currentColor;
+            filter: blur(1px);
+        }
+
+        .drop::after {
+            content: "";
+            position: absolute;
+            width: 180%;
+            height: 40%;
+            left: 50%;
+            bottom: -8px;
+            transform: translateX(-50%);
+            border-radius: 50%;
+            background: currentColor;
+            filter: blur(14px);
+            opacity: 0.45;
+        }
+
+        .drop-1 {
+            left: 8%;
+            width: 18px;
+            height: 90px;
+            color: #7c3aed;
+            animation-duration: 2.8s;
+            animation-delay: 0s;
+        }
+
+        .drop-2 {
+            left: 24%;
+            width: 14px;
+            height: 75px;
+            color: #ec4899;
+            animation-duration: 2.1s;
+            animation-delay: 0.4s;
+        }
+
+        .drop-3 {
+            left: 42%;
+            width: 22px;
+            height: 110px;
+            color: #2563eb;
+            animation-duration: 3.2s;
+            animation-delay: 1s;
+        }
+
+        .drop-4 {
+            left: 61%;
+            width: 16px;
+            height: 82px;
+            color: #06b6d4;
+            animation-duration: 2.4s;
+            animation-delay: 0.8s;
+        }
+
+        .drop-5 {
+            left: 79%;
+            width: 20px;
+            height: 100px;
+            color: #22c55e;
+            animation-duration: 2.9s;
+            animation-delay: 1.3s;
+        }
+
+        .drop-6 {
+            left: 90%;
+            width: 12px;
+            height: 65px;
+            color: #f59e0b;
+            animation-duration: 1.9s;
+            animation-delay: 0.2s;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-200px) scale(0.75);
+                opacity: 0;
+            }
+
+            12% {
+                opacity: 1;
+            }
+
+            50% {
+                transform: translateY(50vh) scale(1);
+                opacity: 1;
+            }
+
+            85% {
+                opacity: 0.95;
+            }
+
+            100% {
+                transform: translateY(120vh) scale(1.15);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="drop drop-1"></div>
+        <div class="drop drop-2"></div>
+        <div class="drop drop-3"></div>
+        <div class="drop drop-4"></div>
+        <div class="drop drop-5"></div>
+        <div class="drop drop-6"></div>
+    </div>
+</body>
+</html>

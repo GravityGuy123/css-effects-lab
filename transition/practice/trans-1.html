@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition 1</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .container {
+            display: flex;
+            width: 100%;
+            min-height: 100vh;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 0.5rem 2rem;
+            color: white;
+            border: none;
+            font-size: 2rem;
+        }
+        
+        .item-1 {
+            transition: background-color 0.5s linear;
+        }
+
+        .item-2 {
+            transition: background-color 0.5s ease;
+        }
+
+        .item-3 {
+            transition: background-color 1s ease-in;
+        }
+
+        .item-4 {
+            transition: background-color 1s ease-out;
+        }
+
+        .item-5 {
+            transition: background-color 1s ease-in-out;
+        }
+
+
+        .btn:hover{
+            background-color: magenta;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button class="btn item-1">Click 1</button>
+        <button class="btn item-2">Click 2</button>
+        <button class="btn item-3">Click 3</button>
+        <button class="btn item-4">Click 4</button>
+        <button class="btn item-5">Click 5</button>
+    </div>
+</body>
+</html>

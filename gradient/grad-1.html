@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Gradients - 1</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            /* background-image: linear-gradient(); */
+            /* background: linear-gradient(to right, rgb(161, 161, 218), rgb(168, 26, 168)); */
+            /* color: white; */
+            /* background: linear-gradient(to right, red, blue); */
+        }
+
+        .item-1 {
+            /* background: linear-gradient(to right, darkCyan, rgb(44, 133, 44)); */
+            /* background: linear-gradient(to right, red, blue); */
+            /* background: linear-gradient(red, blue); */
+            background: linear-gradient(190deg, red, blue, yellow);
+        }
+        
+        .item-2 {
+            /* background-image: linear-gradient(to left, indigo, rgb(33, 103, 131)); */
+            background-image: linear-gradient(93deg, indigo, rgb(95, 131, 145));
+        }
+
+        .item-3 {
+            background: linear-gradient(to bottom, yellow, magenta);
+        }
+
+        .item-4 {
+            background-image: linear-gradient(to top, rgb(135, 206, 206), rgb(44, 133, 44));
+        }
+
+        .item-5 {
+            background: linear-gradient(to right, darkCyan, rgb(44, 133, 44));
+        }
+
+    </style>
+</head>
+<body>
+    <div class="items item-1">Box 1</div>
+    <div class="items item-2">Box 2</div>
+    <div class="items item-3">Box 3</div>
+    <div class="items item-4">Box 4</div>
+    <div class="items item-5">Box 5</div>
+</body>
+</html>

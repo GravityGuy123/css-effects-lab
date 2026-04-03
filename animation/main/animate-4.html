@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation 1</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .container {
+            margin-top: 1rem;
+            width: 100%;
+            height: calc(100vh - 1rem);
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            overflow: hidden;
+        }
+        
+        .box {
+            background-color: indigo;
+            color: white;
+            width: 100px;
+            height: 100px;
+            text-align: center;
+            line-height: 100px;
+            font-size: 2rem;
+            border-radius: 50%;
+            animation: bounce 4s infinite;
+        }
+
+        @keyframes bounce {
+            0% {
+                transform: translateY(0) scale(1, 1);
+                animation-timing-function: ease-in;
+            }
+
+            35% {
+                transform: translateY(calc(100vh - 117px)) scale(1, 1);
+                animation-timing-function: ease-out;
+            }
+
+            40% {
+                transform: translateY(calc(100vh - 100px)) scale(1.15, 0.85);
+                animation-timing-function: ease-in;
+            }
+
+            55% {
+                transform: translateY(60%) scale(0.95, 1.05);
+                animation-timing-function: ease-out;
+            }
+
+            70% {
+                transform: translateY(calc(100vh - 100px)) scale(1.08, 0.92);
+                animation-timing-function: ease-in;
+            }
+
+            80% {
+                transform: translateY(30%) scale(0.98, 1.02);
+                animation-timing-function: ease-out;
+            }
+
+            90% {
+                transform: translateY(calc(100vh - 100px)) scale(1.04, 0.96);
+            }
+
+            100% {
+                transform: translateY(0) scale(1, 1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="box">Box</section>
+    </div>
+</body>
+</html>

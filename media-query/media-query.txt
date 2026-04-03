@@ -1,0 +1,16 @@
+/* base styles = small screens first < 567px */
+
+        /* >= 576px 
+            Larger Phones - optional
+            phones in landscape
+         */
+        @media (min-width: 576px) {  }
+
+        /* Tablet (Potrait) - common */
+        @media (min-width: 768px) {  } 
+
+        /* iPads/tablets (landscape) - common */
+        @media (min-width: 992px) { }  
+
+        @media (min-width: 1200px) {  }  /* common */
+        @media (min-width: 1400px) {  }  /* optional */

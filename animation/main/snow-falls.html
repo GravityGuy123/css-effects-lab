@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glowing Snow Animation</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at top, rgba(255, 255, 255, 0.08), transparent 30%),
+                linear-gradient(to bottom, #07111f, #0b1730 45%, #030712 100%);
+        }
+
+        .container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .snow {
+            position: absolute;
+            top: -60px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow:
+                0 0 8px rgba(255, 255, 255, 0.9),
+                0 0 16px rgba(173, 216, 255, 0.7),
+                0 0 28px rgba(173, 216, 255, 0.45);
+            animation-name: snowfall;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+        .snow-1 {
+            left: 5%;
+            width: 10px;
+            height: 10px;
+            animation-duration: 7s;
+            animation-delay: 0s;
+        }
+
+        .snow-2 {
+            left: 15%;
+            width: 14px;
+            height: 14px;
+            animation-duration: 9s;
+            animation-delay: 1s;
+        }
+
+        .snow-3 {
+            left: 28%;
+            width: 8px;
+            height: 8px;
+            animation-duration: 6s;
+            animation-delay: 2s;
+        }
+
+        .snow-4 {
+            left: 40%;
+            width: 16px;
+            height: 16px;
+            animation-duration: 10s;
+            animation-delay: 0.5s;
+        }
+
+        .snow-5 {
+            left: 52%;
+            width: 11px;
+            height: 11px;
+            animation-duration: 8s;
+            animation-delay: 1.5s;
+        }
+
+        .snow-6 {
+            left: 64%;
+            width: 7px;
+            height: 7px;
+            animation-duration: 6.5s;
+            animation-delay: 3s;
+        }
+
+        .snow-7 {
+            left: 75%;
+            width: 13px;
+            height: 13px;
+            animation-duration: 9.5s;
+            animation-delay: 2.2s;
+        }
+
+        .snow-8 {
+            left: 86%;
+            width: 9px;
+            height: 9px;
+            animation-duration: 7.5s;
+            animation-delay: 0.8s;
+        }
+
+        .snow-9 {
+            left: 93%;
+            width: 15px;
+            height: 15px;
+            animation-duration: 11s;
+            animation-delay: 1.8s;
+        }
+
+        @keyframes snowfall {
+            0% {
+                transform: translateY(-80px) translateX(0);
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 1;
+            }
+
+            25% {
+                transform: translateY(25vh) translateX(20px);
+            }
+
+            50% {
+                transform: translateY(50vh) translateX(-15px);
+            }
+
+            75% {
+                transform: translateY(75vh) translateX(18px);
+            }
+
+            100% {
+                transform: translateY(110vh) translateX(-10px);
+                opacity: 0.2;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="snow snow-1"></div>
+        <div class="snow snow-2"></div>
+        <div class="snow snow-3"></div>
+        <div class="snow snow-4"></div>
+        <div class="snow snow-5"></div>
+        <div class="snow snow-6"></div>
+        <div class="snow snow-7"></div>
+        <div class="snow snow-8"></div>
+        <div class="snow snow-9"></div>
+    </div>
+</body>
+</html>

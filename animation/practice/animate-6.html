@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation 6</title>
+    <style>
+        *{
+            margin: 0%;
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            column-gap: 140px;
+            /* row-gap: 3px; */
+        }
+        
+        .box {
+            background-color: darkblue;
+            color: white;
+            width: 100px;
+            height: 100px;
+            font-size: 2rem;
+            text-align: center;
+            align-content: center;
+            border-radius: 10px;
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+            animation-duration: 3s;
+            animation-timing-function: ease;
+            animation-iteration-count: infinite;
+        }
+        
+        .box-1 {
+            animation-name: box-1-grow;
+        }
+
+        .box-2 {
+            background-color: magenta;
+            animation-name: box-2-grow;
+        }
+
+
+        @keyframes grow {
+            from {transform: scale(1);}
+            to {transform: scale(2);}
+        }
+
+        @keyframes box-1-grow {
+            0% {transform: scale(1);}
+            50% {transform: scale(2) rotate(360deg);}
+            100% {transform: scale(1) rotate(0);}
+        }
+
+        @keyframes box-2-grow {
+            0% {transform: scale(1);}
+            50% {transform: scale(2) rotate(-360deg);}
+            100% {transform: scale(1) rotate(0);}
+        }
+    </style>
+</head>
+<body>
+    <section class="container">
+        <div class="box box-1">Hello</div>
+        <div class="box box-2">Xup</div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition 2</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <style>
+        header {
+            background-color: #fff;
+            display: flex;
+            width: 100%;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 2rem;
+            justify-content: center;
+        }
+
+        ul {
+            display: flex;
+            list-style-type: none;
+            gap: 1.5rem;
+        }
+
+        .links {
+            padding: 0.4rem 0.7rem;
+            /* transition-property: background-color, color, transform;
+            transition-duration: 0.5s, 0.5s, 0.5s;
+            transition-timing-function: ease, ease, ease; */
+            /* transition-property: background-color, color, transform; */
+            transition-property: text-decoration, transform;
+            transition-duration: 0.5s;
+            transition-timing-function: ease;
+        }
+
+        .links:hover {
+            text-decoration: underline;
+            /* color: white; */
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <ul>
+            <li class="links"><a href="">Home</a></li>
+            <li class="links"><a href="">About</a></li>
+            <li class="links"><a href="">Services</a></li>
+            <li class="links"><a href="">Contact</a></li>
+            <li class="links"><a href="">Blog</a></li>
+        </ul>
+    </header>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Demo 1</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        header {
+            width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            align-content: center;
+            column-gap: 24px;
+            margin-bottom: 2rem;
+            background: var(--bg);
+        }
+
+        .logo-div {
+            /* width: 100%; */
+            display: flex;
+            flex-wrap: wrap;
+            margin-right: auto;
+        }
+
+        .logo-div h1 {
+            font-size: clamp(1.4rem, 2.8vw, 2.3rem);
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--gap-lg);
+            align-items: center;
+            margin-right: 2rem;
+        }
+
+        .nav-icons {
+            display: flex;
+            list-style-type: none;
+            flex-wrap: wrap;
+            gap: var(--gap-lg);
+        }
+
+        .btn {
+            background: var(--primary);
+            padding: var(--size-sm) var(--size-lg);
+            border-radius: var(--radius-sm);
+            color: var(--white);
+        }
+
+
+        @media (min-width: 768px) {
+            .logo-div h1 {
+                /* font-size: 2ch; */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <section class="logo-div">
+                <h1>Explore The World</h1>
+            </section>
+
+            <nav>
+                <ul class="nav-icons">
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Destinations</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+                <a href="" class="btn signup-btn">Sign Up</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="main-content">
+                <h1>Discover Beautiful Places</h1>
+                <p>Find your next adventure and explore the world's most stunning locations</p>
+                <a href="" class="btn explore-btn">Explore Now</a>
+            </section>
+        </main>
+        <footer></footer>
+    </div>
+</body>
+</html>

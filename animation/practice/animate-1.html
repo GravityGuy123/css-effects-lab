@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation 1</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-color: black;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            position: relative;
+            min-height: 100vh;
+            background-image: url("images/1.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /*
+        ::before = creates a virtual element inside the selected element, before its real content 
+
+        ::after = creates a virtual element inside the selected element, after its real content
+        */
+
+        .container::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-color: black;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: 1;
+        }
+
+        .container:hover::before {
+            opacity: 0.6;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .btn:hover {
+            background-color: red;
+            transform: scale(1.05);
+        }
+
+        .btn:active {
+            background-color: green;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button class="btn">Click me</button>
+    </div>
+</body>
+</html>

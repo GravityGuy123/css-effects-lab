@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Crumbs Header</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f3eb;
+    }
+
+    .site-header {
+      background: #ffffff;
+      border-bottom: 1px solid #eee3d4;
+    }
+
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #2f241b;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-tagline {
+      font-size: 0.78rem;
+      color: #8f7b67;
+      margin-top: 3px;
+    }
+
+    .nav-area {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin-left: auto;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .main-nav a {
+      position: relative;
+      text-decoration: none;
+      color: #2f241b;
+      font-size: 0.98rem;
+      font-weight: 500;
+      padding-bottom: 8px;
+      transition: color 0.2s ease;
+    }
+
+    .main-nav a:hover {
+      color: #b55b1c;
+    }
+
+    .main-nav a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 28px;
+      height: 3px;
+      background: #b55b1c;
+      border-radius: 999px;
+    }
+
+    .order-btn {
+      text-decoration: none;
+      background: #b55b1c;
+      color: #ffffff;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: background 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .order-btn:hover {
+      background: #9f4f17;
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 900px) {
+      .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-area {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .main-nav {
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header-container {
+        padding: 16px 20px;
+      }
+
+      .brand-name {
+        font-size: 1.45rem;
+      }
+
+      .brand-tagline {
+        font-size: 0.72rem;
+      }
+
+      .nav-area {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="brand">
+        <img src="logo.png" alt="Sweet Crumbs Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Sweet Crumbs</span>
+          <span class="brand-tagline">Freshly Baked, Every Day</span>
+        </div>
+      </a>
+
+      <div class="nav-area">
+        <nav class="main-nav">
+          <a href="#" class="active">Home</a>
+          <a href="#">Menu</a>
+          <a href="#">About</a>
+          <a href="#">Visit</a>
+          <a href="#">Contact</a>
+        </nav>
+
+        <a href="#" class="order-btn">Order Online</a>
+      </div>
+    </div>
+  </header>
+</body>
+</html>

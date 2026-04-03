@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation 6</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        body {
+            margin-top: 1rem;
+            width: 100%;
+            height: calc(100vh - 1rem);
+            display: flex;
+            justify-content: center;
+            /* align-items: center; */
+        }
+        
+        .box {
+            background-color: darkblue;
+            color: white;
+            width: 100px;
+            height: 100px;
+            padding: 10px;
+            font-size: 1.5rem;
+            text-align: center;
+            align-content: center;
+            align-items: center;
+            border-radius: 100%;
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+            animation-duration: 2s;
+            animation-timing-function: ease;
+            animation-iteration-count: infinite;
+            /* animation-name: flip-move; */
+            animation-name: bounce;
+        }
+
+        @keyframes flip-move {
+            0% {transform: translate(0);}
+
+            25% {
+                background-color: red;
+                transform: translate(150px) rotate(190deg);
+            }
+
+            50% {
+                background-color: indigo;
+                transform: translate(calc(100vw - 100px)) rotate(360deg);
+            }
+
+            75% {
+                background-color: green;
+                transform: translate(150px) rotate(190deg);}
+
+            100% {transform: translate(0);}
+        }
+
+        @keyframes bounce {
+            0% {transform: translate(0, 0);}
+            50% {transform: translate(0, calc(100vh - 116px));}
+            100% {transform: translate(0, 0);}
+        }
+    </style>
+</head>
+<body>
+    <!-- <div class="box box-1">Box</div> -->
+    <div class="box box-2">Bounce</div>
+</body>
+</html>

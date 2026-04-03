@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigations</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <style>
+        header {
+            width: 100%;
+            background-color: #fff;
+            display: flex;
+            align-items: center;
+            padding: 1.5rem;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-div {
+            display: flex;
+            margin-right: auto;
+        }
+
+        ul {
+            list-style-type: none;
+            display: flex;
+            gap: 10px;
+        }
+
+        a {
+            display: inline-block;
+            padding: 0.4rem 0.5rem;
+            border-radius: 5px;
+
+            /* transition-property: background-color, transform;
+            transition-duration: 0.3s, 0.3s;
+            transition-timing-function: ease, ease; */
+            
+            transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+        }
+
+        a:hover {
+            background-color: darkblue;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        @media (min-width: 768px) {
+            nav {
+                margin-right: 1.5rem;
+            }
+        }
+
+        @media (min-width: 990px) {
+            nav {
+                margin-right: 4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-div">
+            <h2>Navigations</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Testimonials</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>

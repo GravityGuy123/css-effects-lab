@@ -1,0 +1,47 @@
+Short summary
+
+CSS transition is used to make CSS property changes happen smoothly over time instead of instantly.
+
+It controls:
+what changes
+how long it takes
+how the speed behaves
+when it starts
+
+
+transition: property duration timing-function delay;
+
+It is the shortcut version of writing them separately:
+
+transition-property: width;
+transition-duration: 1s;
+transition-delay: 0s;
+transition-timing-function: ease;
+
+
+What is CSS transform?
+The CSS transform property is used to visually change an element.
+
+It can make an element:
+- move
+- grow
+- shrink
+- rotate
+- tilt
+
+
+1. translate() — moving an element.
+translate() moves an element from its original position.
+
+Syntax:
+
+transform: translate(x, y);
+first value = horizontal movement
+second value = vertical movement
+
+Positive and negative values matter:
+
+positive x = move right
+negative x = move left
+positive y = move down
+negative y = move up

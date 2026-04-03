@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        main {
+            display: flex;
+            /* background: linear-gradient(180deg, #fbf6ef 0%, #f9f2e8 100%); */
+        }
+            
+        .container {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            padding: 38px;
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            color: var(--primary);
+            font-weight: bold;
+            font-size: var(--size-lg);
+        }
+
+        .hero-title {
+            color: var(--text);
+            font-size: clamp(2.4rem, 4.8vw, 4.3rem);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="hero" id="home">
+        <div class="container">        
+            <section class="left-hero">
+                <p class="eyebrow">Baked Fresh Daily</p>
+                <h1 class="hero-title">Artisan Bakes Made with Love</h1>
+                <p class="hero-copy">
+                    Handcrafted breads, pastries, and cakes — baked fresh every morning in our
+                    local bakery.
+                </p>
+    
+                <div class="left-cta">
+                    <button type="button" class="btn-primary">View Today's Menu</button>
+                    <button type="button" class="btn-secondary">Order Now</button>
+                </div>
+    
+                <div class="location">
+                    <div>
+                        <i class="fa-regular fa-clock icon-sign"></i>
+                        <p>Open daily from 7:00 AM - 6:00 PM</p>
+                    </div>
+    
+                    <div>
+                        <i class="fa-solid fa-location-dot icon-sign"></i>
+                        <p>123 Bakery Lane, Portland</p>
+                    </div>
+                </div>
+            </section>
+    
+            <section class="right-hero">
+                <img src="assets/hero-image.png" alt="Freshly baked delights on display" />
+            </section>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation with vw and vh</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+      }
+
+      .box {
+        width: 150px;
+        height: 150px;
+        background-color: darkblue;
+        animation: move 4s infinite linear;
+      }
+
+      @keyframes move {
+        0% {transform: translate(0, 0);}
+
+        25% {transform: translate(calc(100vw - 150px), 0);}
+
+        50% {transform: translate(calc(100vw - 150px), calc(100vh - 150px));}
+
+        75% {transform: translate(0, calc(100vh - 150px));}
+
+        100% {transform: translate(0, 0);}
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+  </body>
+</html>

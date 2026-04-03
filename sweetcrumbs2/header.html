@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        header {
+            width: 100%;
+            display: flex;
+            background-color: var(--white);
+            padding: var(--size-sm);
+            position: sticky;
+            top: 0;
+        }
+
+        .header-content {
+            width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--size-lg);
+            align-items: center;
+            align-content: center;
+            padding: 12px 0;
+        }
+
+        .logo-content {
+            display: flex;
+            /* flex-direction: column; */
+            margin-right: auto;
+        }
+
+        .logo-div img {
+            width: 3rem;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            margin-right: var(--size-lg);
+            gap: var(--size-sm);
+            align-items: center;
+            align-content: center;
+        }
+
+        .nav-icons {
+            list-style-type: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--size-sm);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            font-size: 1.2rem;
+        }
+
+        .nav-icons a:hover {
+            text-decoration: underline;
+        }
+
+        .order-btn {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: var(--size-sm);
+            border-radius: var(--radius-sm);
+        }
+
+        .order-btn:hover {
+            background: var(--primary-dark);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo-content">
+                <div class="logo-div">
+                    <img src="assets/logo-1.png" alt="Sweet Crumbs logo" />
+                </div>
+                <div class="title-div">
+                    <h2 class="brand-name">Sweet Crumbs</h2>
+                    <p class="brand-caption">Freshly Baked, Every Day</p>
+                </div>
+            </div>
+
+            <nav>
+                <ul class="nav-icons">
+                    <li class="nav-items item-1"><a href="#home">Home</a></li>
+                    <li class="nav-items item-2"><a href="#menu">Menu</a></li>
+                    <li class="nav-items item-3"><a href="#about">About</a></li>
+                    <li class="nav-items item-4"><a href="#visit">Visit</a></li>
+                    <li class="nav-items item-5"><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#order" class="order-btn">Order Online</a>
+            </nav>
+        </div>
+    </header>
+</body>
+</html>

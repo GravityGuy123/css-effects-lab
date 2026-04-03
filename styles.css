@@ -1,0 +1,156 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #f7f1e8;
+    --surface: #fffdf9;
+    --surface-2: #fbf6ef;
+    --surface-3: #f5ede1;
+    --white: #ffffff;
+    --text: #2f241b;
+    --muted: #6f6255;
+    --muted-2: #8f7b67;
+    --line: #eadfce;
+    --primary: #b55b1c;
+    --primary-dark: #984713;
+    --primary-soft: #f3dfcd;
+    --shadow: 0 18px 40px rgba(72, 43, 17, 0.08);
+    --radius-lg: 22px;
+    --radius-md: 16px;
+    --radius-sm: 10px;
+    --container: 1200px;
+    --gap-sm: 6px;
+    --size-sm: 10px;
+    --size-lg: 10px;
+    --size-xl: 20px;
+    --size-md: 36px;
+    --gap-lg: 12px;
+    --gap-xl: 24px;
+}
+
+body {
+    /* margin-left: 2rem; */
+    background-color: rgb(248, 236, 221);
+    font-family: Arial, sans-serif;
+    /* background-color: #f8f3eb; */
+    color: #2f241b;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.items, .box {
+    color: white;
+    padding: 10px;
+    font-size: 2rem;
+}
+
+.item-1 {
+    background-color: darkcyan;
+}
+
+.item-2 {
+    background-color: red;
+}
+
+.item-3 {
+    background-color: darkorange;
+}
+
+.item-4 {
+    background-color: darkblue;
+}
+
+.item-5 {
+    background-color: purple;
+}
+
+.item-6 {
+    background-color: green;
+}
+
+.item-7 {
+    background-color: magenta;
+}
+
+.item-8 {
+    background-color: indigo;
+}
+
+.item-9 {
+    background-color: rgb(45, 45, 151);
+}
+
+.item-10 {
+    background-color: orange;
+}
+
+.item-11 {
+    background-color: rgb(165, 68, 165);
+}
+
+.item-12 {
+    background-color: rgb(65, 185, 179);
+}
+
+.item-13 {
+    background-color: teal;
+}
+
+.item-14 {
+    background-color: crimson;
+}
+
+.item-15 {
+    background-color: steelblue;
+}
+
+.item-16 {
+    background-color: tomato;
+}
+
+.item-17 {
+    background-color: slateblue;
+}
+
+.item-18 {
+    background-color: seagreen;
+}
+
+.item-19 {
+    background-color: chocolate;
+}
+
+.item-20 {
+    background-color: mediumvioletred;
+}
+
+@media (min-width: 768px) {
+    h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (min-width: 990px) {
+    h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (min-width: 990px) {
+    h1 {
+        font-size: 3rem;
+    }
+}
+

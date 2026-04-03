@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query 1</title>
+
+    <style>
+        /* Small Phones */
+        .container {
+            background-color: #fff;
+        }
+
+        /* Larger Phones */
+        @media (min-width: 576px) {
+            body {
+                font-family: 'Courier New', Courier, monospace;
+                background: lightblue;
+            }
+
+            .container {
+                background-color: gainsboro;
+                width: max-content;
+                padding: 1rem;
+            }
+
+            .container h1 {
+                text-transform: uppercase;
+            }
+        }
+
+        /* Tablet (Potrait) - very common */
+        @media (min-width: 768px) {
+            body {
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+
+            .container {
+                background-color: indigo;
+                color: white;
+            }
+
+            .container h1 {
+                text-transform: capitalize;
+            }
+        } 
+
+        /* iPads/tablets (landscape) - common */
+        @media (min-width: 992px) { }  
+
+        @media (min-width: 1200px) {  }  /* common */
+
+        /* Specifying from point to point */
+        @media (min-width: 576px) and (max-width: 768px) {
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="items">My Heading</h1>
+        <p class="items">My Paragraph</p>
+    </div>
+</body>
+</html>

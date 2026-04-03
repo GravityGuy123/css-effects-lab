@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigations</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        header {
+            width: 100%;
+            background-color: #fff;
+            padding: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .logo-div {
+            margin-right: auto;
+            font-size: 1.5rem;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+        }
+
+        ul {
+            display: flex;
+            list-style-type: none;
+            gap: 10px;
+        }
+
+        li a {
+            padding: 0.5rem 0.5rem;
+            transition-property: background-color, transform, border-radius;
+            transition-duration: 1s;
+            transition-timing-function: ease;
+        }
+
+        li a:hover {
+            background-color: darkblue;
+            color: white;
+            border-radius: 10px;
+            transform: scale(1.5);
+        }
+
+        main {
+            width: 100%;
+            /* display: flex; */
+            padding: 1rem;
+            /* flex-wrap: wrap;
+            justify-content: center; */
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            color: white;
+        }
+
+        .items {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 1rem;
+            overflow: hidden;
+            justify-content: center;
+        }
+        
+        img {
+            max-width: 100%;
+            transition: transform 0.5s ease;
+        }
+
+        img:hover {
+            transform: scale(1.2) translate(0, -15px);
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="#" class="logo-div">Logo</a>
+            <nav>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Contact</a></li>
+                    <li><a href="">Services</a></li>
+                    <li><a href="">Blog</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="items item-1">
+                <img src="images/20220729090117.jpg" alt="">
+                <p>Photo 1</p>
+            </div>
+
+            <div class="items item-2">
+                <img src="images/20220802124418.jpg" alt="">
+                <p>Photo 2</p>
+            </div>
+
+            <div class="items item-3">
+                <img src="images/african-american-business-woman.jpg" alt="">
+                <p>Photo 3</p>
+            </div>
+
+            <div class="items item-4">
+                <img src="images/african-american-man-customer-support-operator-with-hands-free-headset-working-office.jpg" alt="">
+                <p>Photo 3</p>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

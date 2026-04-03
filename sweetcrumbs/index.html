@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sweet Crumbs - Freshly Baked Every Day</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #f7f1e8;
+            --surface: #fffdf9;
+            --surface-2: #fbf6ef;
+            --surface-3: #f5ede1;
+            --white: #ffffff;
+            --text: #2f241b;
+            --muted: #6f6255;
+            --muted-2: #8f7b67;
+            --line: #eadfce;
+            --primary: #b55b1c;
+            --primary-dark: #984713;
+            --primary-soft: #f3dfcd;
+            --shadow: 0 18px 40px rgba(72, 43, 17, 0.08);
+            --radius-lg: 22px;
+            --radius-md: 16px;
+            --radius-sm: 10px;
+            --container: 1200px;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        .container {
+            width: min(var(--container), calc(100% - 48px));
+            margin: 0 auto;
+        }
+
+        header {
+            width: 100%;
+            background: var(--white);
+            border-bottom: 1px solid var(--line);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            padding: 18px 0;
+            flex-wrap: wrap;
+        }
+
+        .logo-content {
+            margin-right: auto;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .logo-div img {
+            width: 3rem;
+        }
+
+        .title-div {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.06;
+        }
+
+        .brand-name {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .brand-caption {
+            font-size: 0.78rem;
+            color: var(--muted-2);
+            margin-top: 2px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .nav-icons {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .nav-items a {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text);
+            position: relative;
+            padding-bottom: 8px;
+            transition: color 0.2s ease;
+        }
+
+        .nav-items a:hover {
+            color: var(--primary);
+        }
+
+        .nav-items.item-1 a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 28px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 999px;
+        }
+
+        .order-btn {
+            background: var(--primary);
+            color: var(--white);
+            padding: 12px 18px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .order-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-1px);
+        }
+
+        main {
+            padding: 28px 0 52px;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.03fr 1fr;
+            align-items: center;
+            gap: 40px;
+            background: linear-gradient(180deg, #fbf6ef 0%, #f9f2e8 100%);
+            border-radius: var(--radius-lg);
+            padding: 38px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .left-hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .eyebrow {
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 14px;
+        }
+
+        .hero-title {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(2.4rem, 4.8vw, 4.3rem);
+            line-height: 1.02;
+            color: var(--text);
+            max-width: 10ch;
+            margin-bottom: 18px;
+        }
+
+        .hero-copy {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #5d4f42;
+            max-width: 560px;
+        }
+
+        .left-cta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 28px;
+        }
+
+        .btn-primary,
+        .btn-secondary {
+            border-radius: 10px;
+            padding: 14px 22px;
+            font-size: 0.97rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            border: none;
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary);
+            border: 1.5px solid #d8b89b;
+        }
+
+        .btn-secondary:hover {
+            background: #fff3e9;
+            transform: translateY(-1px);
+        }
+
+        .location {
+            margin-top: 26px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+        }
+
+        .location div {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #6a5a4c;
+            font-size: 0.95rem;
+        }
+
+        .icon-sign {
+            color: var(--primary);
+            font-size: 0.95rem;
+        }
+
+        .right-hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .right-hero img {
+            width: 100%;
+            max-width: 560px;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .best-sellers {
+            margin-top: 28px;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 300px;
+            gap: 28px;
+            align-items: start;
+        }
+
+        .sellers-left {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            box-shadow: 0 14px 32px rgba(72, 43, 17, 0.05);
+        }
+
+        .sellers-head {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 18px;
+            margin-bottom: 22px;
+        }
+
+        .sellers-head .left h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 2rem;
+            line-height: 1.1;
+            margin-bottom: 6px;
+        }
+
+        .sellers-head .left p {
+            font-size: 0.98rem;
+            color: var(--muted);
+        }
+
+        .view-menu-btn {
+            background: transparent;
+            border: none;
+            color: var(--primary);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            padding: 8px 0;
+        }
+
+        .view-menu-btn:hover {
+            color: var(--primary-dark);
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .menu-items {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+            min-width: 0;
+        }
+
+        .menu-items:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 28px rgba(72, 43, 17, 0.08);
+        }
+
+        .menu-image-wrap {
+            background: #ead7bf;
+            aspect-ratio: 1.12 / 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px;
+        }
+
+        .menu-image-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .menu-text {
+            padding: 14px 14px 16px;
+        }
+
+        .menu-text h3 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.15rem;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+
+        .menu-text p {
+            color: var(--muted);
+            font-size: 0.95rem;
+            line-height: 1.55;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.02rem;
+        }
+
+        .sellers-right {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .custom-card {
+            background: #f7eddc;
+            border: 1px solid #eadcc4;
+            border-radius: var(--radius-lg);
+            padding: 26px 22px;
+            text-align: center;
+            box-shadow: 0 12px 24px rgba(72, 43, 17, 0.04);
+        }
+
+        .custom-card .top-icon {
+            color: var(--primary);
+            font-size: 1.15rem;
+            margin-bottom: 14px;
+        }
+
+        .custom-card h3 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 2rem;
+            line-height: 1.1;
+            margin-bottom: 14px;
+        }
+
+        .custom-card p {
+            color: var(--muted);
+            font-size: 0.96rem;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .quote-btn {
+            width: 100%;
+            border: none;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 10px;
+            padding: 13px 16px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .quote-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-1px);
+        }
+
+        .rating-box {
+            margin-top: 18px;
+            padding-top: 18px;
+            border-top: 1px solid #e5d7c0;
+        }
+
+        .rating-line {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.55rem;
+            margin-bottom: 6px;
+        }
+
+        .rating-box p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: var(--muted);
+        }
+
+        .feature-strip {
+            margin-top: 24px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+        }
+
+        .feature-card {
+            padding: 28px 26px;
+            text-align: center;
+            background: rgba(255,255,255,0.45);
+        }
+
+        .feature-card + .feature-card {
+            border-left: 1px solid var(--line);
+        }
+
+        .feature-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+
+        .feature-title i {
+            color: var(--primary);
+            font-size: 1rem;
+        }
+
+        .feature-card p {
+            color: var(--muted);
+            line-height: 1.8;
+            max-width: 26ch;
+            margin: 0 auto;
+        }
+
+        footer {
+            margin-top: 28px;
+            background: #f8f1e6;
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: 34px 30px 18px;
+            box-shadow: 0 12px 28px rgba(72, 43, 17, 0.04);
+        }
+
+        .footer-top {
+            display: grid;
+            grid-template-columns: 1.2fr 0.85fr 0.95fr 1.2fr;
+            gap: 28px;
+            padding-bottom: 26px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .footer-brand .logo-content {
+            margin-right: 0;
+            margin-bottom: 18px;
+        }
+
+        .footer-brand p {
+            color: var(--muted);
+            max-width: 24ch;
+            line-height: 1.85;
+            margin-bottom: 18px;
+        }
+
+        .socials {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .socials a {
+            width: 36px;
+            height: 36px;
+            border: 1px solid var(--line);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text);
+            background: var(--white);
+            transition: all 0.2s ease;
+        }
+
+        .socials a:hover {
+            color: var(--primary);
+            border-color: #d9b694;
+            transform: translateY(-2px);
+        }
+
+        .footer-col h4 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.45rem;
+            margin-bottom: 16px;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            transition: color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .hours-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            color: var(--muted);
+        }
+
+        .open-now {
+            color: var(--primary);
+            font-weight: 700;
+            margin-top: 14px;
+        }
+
+        .subscribe-copy {
+            color: var(--muted);
+            line-height: 1.8;
+            margin-bottom: 16px;
+            max-width: 28ch;
+        }
+
+        .subscribe-form {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .subscribe-form input {
+            flex: 1 1 220px;
+            min-width: 0;
+            border: 1px solid #ded1bc;
+            background: var(--white);
+            border-radius: 8px;
+            padding: 13px 14px;
+            font-size: 0.95rem;
+            color: var(--text);
+            outline: none;
+        }
+
+        .subscribe-form input:focus {
+            border-color: #d2ae89;
+        }
+
+        .subscribe-form button {
+            border: none;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 8px;
+            padding: 13px 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .subscribe-form button:hover {
+            background: var(--primary-dark);
+        }
+
+        .footer-bottom {
+            padding-top: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-bottom-links a:hover {
+            color: var(--primary);
+        }
+
+        @media (max-width: 1100px) {
+            .best-sellers {
+                grid-template-columns: 1fr;
+            }
+
+            .menu {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .footer-top {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 980px) {
+            nav {
+                width: 100%;
+                justify-content: space-between;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                padding: 28px;
+            }
+
+            .hero-title {
+                max-width: 100%;
+            }
+
+            .right-hero {
+                justify-content: flex-start;
+            }
+
+            .right-hero img {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 760px) {
+            .container {
+                width: min(100% - 28px, var(--container));
+            }
+
+            .menu {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-strip {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-card + .feature-card {
+                border-left: none;
+                border-top: 1px solid var(--line);
+            }
+
+            .footer-top {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 680px) {
+            .header-content {
+                padding: 16px 0;
+            }
+
+            .brand-name {
+                font-size: 1.35rem;
+            }
+
+            .brand-caption {
+                font-size: 0.7rem;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 16px;
+            }
+
+            .nav-icons {
+                gap: 16px;
+            }
+
+            .hero {
+                padding: 22px 18px;
+                border-radius: 14px;
+            }
+
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .hero-copy {
+                font-size: 0.95rem;
+            }
+
+            .location {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .left-cta {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                width: 100%;
+            }
+
+            .sellers-left,
+            .custom-card,
+            footer {
+                padding-left: 18px;
+                padding-right: 18px;
+            }
+
+            .sellers-head {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo-content">
+                <div class="logo-div">
+                    <img src="assets/logo-1.png" alt="Sweet Crumbs logo" />
+                </div>
+                <div class="title-div">
+                    <h2 class="brand-name">Sweet Crumbs</h2>
+                    <p class="brand-caption">Freshly Baked, Every Day</p>
+                </div>
+            </div>
+
+            <nav>
+                <ul class="nav-icons">
+                    <li class="nav-items item-1"><a href="#home">Home</a></li>
+                    <li class="nav-items item-2"><a href="#menu">Menu</a></li>
+                    <li class="nav-items item-3"><a href="#about">About</a></li>
+                    <li class="nav-items item-4"><a href="#visit">Visit</a></li>
+                    <li class="nav-items item-5"><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#order" class="order-btn">Order Online</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="hero" id="home">
+                <section class="left-hero">
+                    <p class="eyebrow">Baked Fresh Daily</p>
+                    <h1 class="hero-title">Artisan Bakes Made with Love</h1>
+                    <p class="hero-copy">
+                        Handcrafted breads, pastries, and cakes — baked fresh every morning in our
+                        local bakery.
+                    </p>
+
+                    <div class="left-cta">
+                        <button type="button" class="btn-primary">View Today's Menu</button>
+                        <button type="button" class="btn-secondary">Order Now</button>
+                    </div>
+
+                    <div class="location">
+                        <div>
+                            <i class="fa-regular fa-clock icon-sign"></i>
+                            <p>Open daily from 7:00 AM - 6:00 PM</p>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-location-dot icon-sign"></i>
+                            <p>123 Bakery Lane, Portland</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="right-hero">
+                    <img src="assets/hero-image.png" alt="Freshly baked delights on display" />
+                </section>
+            </section>
+
+            <section class="best-sellers" id="menu">
+                <section class="sellers-left">
+                    <div class="sellers-head">
+                        <div class="left">
+                            <h2>Our Best Sellers</h2>
+                            <p>Customer favorites, baked fresh every day</p>
+                        </div>
+
+                        <div class="right">
+                            <button class="view-menu-btn" type="button">
+                                <span>View Full Menu</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <section class="menu">
+                        <article class="menu-items">
+                            <div class="menu-image-wrap">
+                                <img src="assets/pile-of-croissant.png" alt="Classic croissant" />
+                            </div>
+                            <div class="menu-text">
+                                <h3>Classic Croissant</h3>
+                                <p>Buttery, flaky, golden brown</p>
+                                <span class="price">$3.50</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-items">
+                            <div class="menu-image-wrap">
+                                <img src="assets/sourdough-on-wooden-board.png" alt="Sourdough bread on wooden board" />
+                            </div>
+                            <div class="menu-text">
+                                <h3>Sourdough Bread</h3>
+                                <p>Rustic artisan loaf</p>
+                                <span class="price">$6.00</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-items">
+                            <div class="menu-image-wrap">
+                                <img src="assets/chokoloate-cup-cookie.png" alt="Vanilla cupcakes" />
+                            </div>
+                            <div class="menu-text">
+                                <h3>Vanilla Cupcake</h3>
+                                <p>With cream cheese frosting</p>
+                                <span class="price">$4.25</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-items">
+                            <div class="menu-image-wrap">
+                                <img src="assets/chocolate-chip-cookie.png" alt="Chocolate chip cookies" />
+                            </div>
+                            <div class="menu-text">
+                                <h3>Chocolate Chip Cookie</h3>
+                                <p>Chewy &amp; packed with chocolate</p>
+                                <span class="price">$2.75</span>
+                            </div>
+                        </article>
+                    </section>
+                </section>
+
+                <aside class="sellers-right">
+                    <div class="custom-card">
+                        <div class="top-icon">
+                            <i class="fa-solid fa-cake-candles"></i>
+                        </div>
+                        <h3>Custom Cakes for Every Occasion</h3>
+                        <p>
+                            Birthdays, weddings, events, and more — made to order with care and style.
+                        </p>
+                        <button type="button" class="quote-btn">Request a Quote</button>
+
+                        <div class="rating-box">
+                            <div class="rating-line">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.9/5</span>
+                            </div>
+                            <p>from 200+ happy customers</p>
+                        </div>
+                    </div>
+                </aside>
+            </section>
+
+            <section class="feature-strip">
+                <article class="feature-card">
+                    <h3 class="feature-title">
+                        <i class="fa-solid fa-wheat-awn"></i>
+                        <span>Fresh Ingredients</span>
+                    </h3>
+                    <p>We use locally sourced flour, free-range eggs, and real butter.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="feature-title">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Made with Care</span>
+                    </h3>
+                    <p>Every item is handcrafted in small batches each morning.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3 class="feature-title">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <span>Easy Pickup</span>
+                    </h3>
+                    <p>Order online and pick up fresh from our bakery.</p>
+                </article>
+            </section>
+
+            <footer id="contact">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <div class="logo-content">
+                            <div class="logo-div">
+                                <img src="assets/logo-1.png" alt="Sweet Crumbs logo" />
+                            </div>
+                            <div class="title-div">
+                                <h2 class="brand-name">Sweet Crumbs</h2>
+                                <p class="brand-caption">Freshly Baked, Every Day</p>
+                            </div>
+                        </div>
+
+                        <p>Portland’s neighborhood bakery serving fresh bakes since 2015.</p>
+
+                        <div class="socials">
+                            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Location"><i class="fa-solid fa-location-dot"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#visit">Visit Us</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col" id="visit">
+                        <h4>Hours</h4>
+                        <ul class="hours-list">
+                            <li>Mon – Fri: 7:00 AM – 6:00 PM</li>
+                            <li>Saturday: 8:00 AM – 5:00 PM</li>
+                            <li>Sunday: 8:00 AM – 2:00 PM</li>
+                        </ul>
+                        <p class="open-now">Open Now</p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Stay in the Loop</h4>
+                        <p class="subscribe-copy">
+                            Get updates on daily specials and new treats straight to your inbox.
+                        </p>
+
+                        <form class="subscribe-form">
+                            <input type="email" placeholder="you@example.com" />
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>© 2024 Sweet Crumbs Bakery. All rights reserved.</p>
+
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </main>
+</body>
+</html>

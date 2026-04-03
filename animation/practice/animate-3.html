@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation 3</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <style>
+      .box {
+        background-color: darkblue;
+        width: 150px;
+        height: 150px;
+        position: relative;
+        animation-name: move;
+        animation-duration: 3s;
+        animation-iteration-count: infinite;
+      }
+
+      @keyframes move {
+        0% {top: 0; left: 0;}
+
+        25% {top: 0; left: calc(100vw - 150px);}
+
+        50% {top: calc(100vh - 150px); left: calc(100vw - 150px);}
+
+        75% {top: calc(100vh - 150px); left: 0;}
+
+        100% {top: 0; left: 0;}
+      }
+
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+        }
+
+        100% {
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+  </body>
+</html>

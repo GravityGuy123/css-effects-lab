@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Viewport Example</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 1rem;
+      }
+
+      .card {
+        background: #f1f1f1;
+        padding: 1rem;
+        border-radius: 8px;
+      }
+
+      @media (min-width: 768px) {
+        .card {
+          max-width: 600px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Viewport Demo</h1>
+      <p>This page includes the viewport meta tag.</p>
+    </div>
+  </body>
+</html>

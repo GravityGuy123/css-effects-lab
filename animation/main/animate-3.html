@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation 1</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .container {
+            margin-top: 1rem;
+            padding: 1rem;
+            width: 100%; height: calc(100vh - 1rem);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .box {
+            background-color: indigo; color: white;
+            width: 100px; height: 100px;
+            text-align: center; align-content: center;
+            font-size: 2rem;
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+            animation: fade-in 3s ease infinite;
+        }
+
+        @keyframes fade-in {
+
+            0% {opacity: 0; transform: scale(0.8);}
+  
+            25% {opacity: 0.5; transform: scale(1) rotate(190deg); border-radius: 25%;}
+
+            50% {opacity: 1; transform: scale(1.5) rotate(360deg); border-radius: 100%;}
+
+            75% {opacity: 0.5; transform: scale(1) rotate(190deg); border-radius: 25%;}
+
+            100% {opacity: 0; transform: scale(0.8);}
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="box">Box</section>
+    </div>
+</body>
+</html>

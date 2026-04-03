@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radial Gradient</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .item-1 {
+            background: radial-gradient(yellow, blue);
+        }
+        
+        .item-2 {
+            background: radial-gradient(red, blue);
+            background: radial-gradient(circle at center, red, blue);
+        }
+        
+        .item-3 {
+            background: radial-gradient(circle, yellow, blue);
+            background: radial-gradient(circle at center, yellow, blue);
+        }
+        
+        .item-4 {
+            background: radial-gradient(ellipse, yellow, blue);
+        }
+        
+        .item-5 {
+            /* background: radial-gradient(yellow, blue); */
+            background: radial-gradient(circle at top, yellow, rgb(128, 0, 21));
+        }
+        
+        .item-6 {
+            /* background: radial-gradient(yellow, blue); */
+            background: radial-gradient(circle at top, rgb(116, 197, 211), magenta);
+        }
+        
+        .item-7 {
+            /* background: radial-gradient(yellow, blue); */
+            background: radial-gradient(circle at top, yellow, rgb(128, 0, 21));
+        }
+        
+        .item-8 {
+            /* background: radial-gradient(yellow, blue); */
+            /* background: radial-gradient(circle at top, yellow, rgb(128, 0, 21)); */
+            /* background: radial-gradient(circle at 20% 30%, yellow, blue); */
+            background: radial-gradient(circle closest-side, red, blue);
+            background: radial-gradient(circle closest-corner, red, blue);
+            background: radial-gradient(circle farthest-side, red, blue);
+            background: radial-gradient(circle farthest-corner, red, blue);
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- <div class="items item-1">Item 1</div>
+    <div class="items item-2">Item 2</div>
+    <div class="items item-3">Item 3</div>
+    <div class="items item-4">Item 4</div> -->
+    <div class="items item-5">Item 5</div>
+    <div class="items item-6">Item 6</div>
+    <div class="items item-7">Item 7</div>
+    <div class="items item-8">Item 8</div>
+</body>
+</html>

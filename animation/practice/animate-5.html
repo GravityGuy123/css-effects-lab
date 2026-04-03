@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation 5</title>
+    <style>
+      .box {
+        background-color: tomato;
+        width: 150px;
+        height: 150px;
+        /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+        animation-name: slide;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+      }
+
+      @keyframes slide {
+        from {transform: translateX(0);}
+        to {transform: translateX(300px);}
+      }
+
+      @keyframes growAndFade {
+        0% {
+          opacity: 0;
+          transform: scale(0.8);
+        }
+
+        50% {
+          opacity: 1;
+          transform: scale(1.05);
+        }
+
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+  </body>
+</html>
